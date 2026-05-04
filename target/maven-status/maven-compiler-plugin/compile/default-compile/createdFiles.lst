@@ -1,0 +1,6 @@
+modelo\Producto.class
+dao\ConexionDB.class
+vista\main.class
+dao\ProductoDAO.class
+com\mycompany\crud_inventario\CRUD_Inventario.class
+servicio\servicio.class
